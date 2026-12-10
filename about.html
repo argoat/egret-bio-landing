@@ -3,183 +3,165 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>服务边界与合作流程 | 鹭白生信</title>
-  <meta name="description" content="了解鹭白生信工作室的轻量级标准化服务理念、明确的服务边界、四步标准合作流程以及后续 AI × 基因组数据解读工具的探索规划。">
-  <meta name="keywords" content="生信服务边界,标准化生信流程,数据保密,AI基因组解读,ACMG评级">
+  <title>服务边界与流程 | 鹭白生信</title>
+  <meta name="description" content="了解鹭白生信工作室为什么专注轻量级标准化基础组学分析、四条合作准则以及极简的四步邮件异步交付流程。">
+  <meta name="keywords" content="鹭白生信服务边界,生信标准分析流程,异步邮件合作,基因组解读工具">
   <link rel="canonical" href="https://www.milimaili.com/about.html">
 
-  <meta property="og:title" content="服务边界与合作流程 | 鹭白生信">
+  <meta property="og:title" content="服务边界与流程 | 鹭白生信">
   <meta property="og:description" content="轻量级标准化组学基础分析合作准则与四步交付流程。">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.milimaili.com/about.html">
 
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            brand: {
-              50: '#eef4f9',
-              100: '#d4e3f0',
-              200: '#b8cce0',
-              300: '#9cb5d0',
-              400: '#8fa8c8',
-              500: '#7a9ab8',
-              600: '#6b8cae',
-              700: '#5a7a9c',
-            }
-          },
-          fontFamily: {
-            sans: ['-apple-system', 'BlinkMacSystemFont', '"PingFang SC"', '"Microsoft YaHei"', '"Noto Sans SC"', '"Helvetica Neue"', 'Arial', 'sans-serif'],
-          }
-        }
-      }
-    }
-  </script>
-
   <link rel="stylesheet" href="assets/css/style.css">
   <link rel="icon" href="favicon.ico" type="image/x-icon">
 </head>
+<body>
 
-<body class="font-sans text-slate-800 bg-white antialiased">
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="鹭白生信首页">
+        <img src="assets/images/egret_logo.webp" alt="鹭白生信" class="brand-logo" width="40" height="40">
+        <span class="brand-meta">
+          <span class="brand-title">鹭白生信</span>
+          <span class="brand-sub">Egret Bioinformatics</span>
+        </span>
+      </a>
 
-  <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:px-4 py-2 bg-brand-500 text-white rounded">
-    跳转到主要内容
-  </a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="services.html" class="nav-link">标准管线清单</a>
+        <a href="cases.html" class="nav-link">交付规范</a>
+        <a href="about.html" class="nav-link active">服务边界</a>
+        <a href="contact.html" class="btn btn-primary">邮件预约</a>
+      </nav>
 
-  <!-- Navigation -->
-  <nav class="fixed top-0 w-full bg-white/95 backdrop-blur-sm border-b border-brand-200 z-50" aria-label="主导航">
-    <div class="max-w-6xl mx-auto px-6">
-      <div class="flex justify-between items-center h-20">
-        <a href="index.html" class="flex items-center gap-3 text-xl font-bold text-slate-800 tracking-tight" aria-label="鹭白生信首页">
-          <div class="w-14 h-14 rounded-full overflow-hidden flex-shrink-0 flex items-center justify-center">
-            <img src="assets/images/egret_logo.webp" alt="鹭白生信" class="h-14 w-auto" loading="eager" decoding="async">
-          </div>
-          <span>鹭白生信</span>
-        </a>
-
-        <div class="hidden md:flex items-center gap-8">
-          <a href="services.html" class="text-sm text-slate-600 hover:text-slate-900 transition-colors">标准分析清单</a>
-          <a href="cases.html" class="text-sm text-slate-600 hover:text-slate-900 transition-colors">交付规范与背景</a>
-          <a href="about.html" class="text-sm font-medium text-brand-700">服务边界</a>
-          <a href="contact.html" class="text-sm px-5 py-2 bg-brand-600 text-white rounded hover:bg-brand-700 transition-colors">预约标准分析</a>
-        </div>
-
-        <button id="mobile-menu-btn" class="md:hidden p-2 text-slate-600" aria-expanded="false" aria-controls="mobile-menu" aria-label="打开菜单">
-          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16"/>
-          </svg>
-        </button>
-      </div>
+      <button id="mobile-menu-btn" class="mobile-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="展开菜单">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+      </button>
     </div>
 
-    <div id="mobile-menu" class="md:hidden hidden bg-white border-b border-brand-200" role="menu">
-      <div class="px-6 py-4 space-y-1">
-        <a href="services.html" class="block py-2 text-base text-slate-600" role="menuitem">标准分析清单</a>
-        <a href="cases.html" class="block py-2 text-base text-slate-600" role="menuitem">交付规范与背景</a>
-        <a href="about.html" class="block py-2 text-base text-brand-700 font-medium" role="menuitem">服务边界</a>
-        <a href="contact.html" class="block py-2 text-base text-brand-600 font-medium" role="menuitem">预约标准分析</a>
-      </div>
+    <div id="mobile-menu" class="mobile-drawer" role="menu">
+      <a href="services.html" role="menuitem">标准管线清单</a>
+      <a href="cases.html" role="menuitem">交付规范</a>
+      <a href="about.html" class="active" role="menuitem">服务边界</a>
+      <a href="contact.html" role="menuitem">邮件预约（contact@milimaili.com）</a>
     </div>
-  </nav>
+  </header>
 
   <main id="main-content">
 
-    <section class="pt-36 pb-14 lg:pt-44 lg:pb-16 px-6 bg-brand-50 border-b border-brand-100" aria-labelledby="about-heading">
-      <div class="max-w-6xl mx-auto">
-        <p class="text-xs font-semibold text-brand-600 tracking-widest mb-2">PRINCIPLES &amp; WORKFLOW</p>
-        <h1 id="about-heading" class="text-3xl lg:text-4xl font-bold text-slate-900">为什么我们只专注「标准化基础分析」？</h1>
+    <section class="page-hero" aria-labelledby="page-heading">
+      <div class="container">
+        <div class="eyebrow">OPERATING MODEL</div>
+        <h1 id="page-heading" class="page-title">轻量、透明、有边界的科研协作</h1>
+        <p class="section-desc" style="max-width:720px;">
+          不追求大而全的商业包办，只把最依赖算力环境与生信工程规范的“上游及基础统计管线”做到扎实、准确、省心。
+        </p>
       </div>
     </section>
 
-    <section class="py-16 lg:py-24 px-6" aria-labelledby="philosophy-heading">
-      <div class="max-w-6xl mx-auto grid lg:grid-cols-2 gap-14 items-start">
+    <section class="section">
+      <div class="container grid-2" style="align-items:start;">
         <div>
-          <h2 id="philosophy-heading" class="text-2xl font-bold text-slate-900 mb-5">工作室定位与经营原则</h2>
-          <div class="space-y-4 text-slate-600 leading-relaxed">
+          <div class="eyebrow">WHY STANDARDIZED</div>
+          <h2 class="section-title" style="margin-bottom:16px;">为什么只聚焦三项标准基础分析？</h2>
+          <div style="display:flex; flex-direction:column; gap:14px; font-size:0.95rem; line-height:1.8;">
             <p>
-              鹭白生信由拥有 10 年以上高通量测序科研服务与肿瘤分子诊断流程研发经验的生信工程师主理（中山大学生物信息学硕士背景）。
+              在实际科研工作中，很多课题组并不缺理解生物学问题的头脑，真正卡住进度的往往是：服务器环境配置繁琐、几十上百 G 的原始 <span class="inline-code">FASTQ</span> 比对定量耗时易错、或者外包公司给的封闭报告缺少干净的标准中间表格。
             </p>
             <p>
-              在传统科研生信外包中，最消耗双方的往往不是上游标准数据处理，而是缺乏明确生物学假设的“大海捞针式挖掘”与无休止的图表样式返工。因此，我们将业务收敛为<strong>边界清晰、一口价、高质量的标准组学基础分析</strong>：
+              反过来，传统生信服务中最消耗双方心力的，往往是缺乏明确前提的“试探性挖掘”与反复调整图表配色。
             </p>
             <p>
-              我们为您高效跑通最吃算力与工程经验的上游及基础统计管线（WGS、Bulk RNA-seq、WES Germline/Somatic、16S &amp; ITS），将经过严格质控核验的<strong>通用标准格式结果表</strong>完整交付给您；下游生物学故事提炼与个性化绘图留给最懂课题本身的研究者。
+              因此，鹭白生信采用<strong>极简标准化模式</strong>：严格收敛在 <strong>Bulk 转录组、WES 胚系变异、16S &amp; ITS 扩增子</strong> 三条成熟自建管线上，用清晰的一口价为您快速跑出经过严格质控的通用格式基础结果；把下游生物学假说验证的自由度完整交还给研究者。
             </p>
             <p>
-              同时，工作室长期关注 <strong>AI × 基因组学实用工具</strong>方向，后续将逐步探索面向 WES 变异报告辅助解读、ACMG 致病性分级核验与突变注释的轻量级 SaaS 工具研发。
+              在基础服务之外，工作室长期关注 <strong>AI × 基因组解读自动化</strong>方向，未来将视精力逐步探索面向 WES 变异解读、ACMG 致病性评级辅助等场景的实用在线小工具。
             </p>
           </div>
         </div>
 
-        <div class="bg-slate-50 border border-brand-200 rounded-lg p-8 space-y-6">
-          <h2 class="text-xl font-bold text-slate-900">四条合作底线</h2>
+        <div class="card" style="gap:18px;">
+          <div class="eyebrow" style="margin-bottom:0;">FOUR PRINCIPLES · 四条合作准则</div>
           <div>
-            <h3 class="font-semibold text-slate-900 mb-1">1. 范围前置锁定</h3>
-            <p class="text-sm text-slate-600 leading-relaxed">启动前书面确认输入样本数、参考基因组版本与标准交付物清单，按标准项目一口价结算，无隐性增项。</p>
-          </div>
-          <div>
-            <h3 class="font-semibold text-slate-900 mb-1">2. 默认不接散单定制与论文代写</h3>
-            <p class="text-sm text-slate-600 leading-relaxed">默认不提供基于基础结果之外的个性化挖掘、纯公共库拼凑与论文返修兜底；少数目标极其明确的定制合作，仅限当期精力允许时另行线下沟通。</p>
+            <h3 style="font-size:1rem; margin-bottom:4px;">1. 交付清单与价格前置锁定</h3>
+            <p>启动前通过邮件书面确认物种版本、样本数、标准交付文件清单与固定总价，中途无任何隐性增项。</p>
           </div>
           <div>
-            <h3 class="font-semibold text-slate-900 mb-1">3. 诚实报告数据质量</h3>
-            <p class="text-sm text-slate-600 leading-relaxed">不修饰、不篡改任何统计值与 P 值；若原始测序质量、捕获效率或样本分组存在客观缺陷，第一时间如实反馈。</p>
+            <h3 style="font-size:1rem; margin-bottom:4px;">2. 默认不接下游个性化散单</h3>
+            <p>基于标准结果之外的个性化分析、定制改图、纯公共数据库挖掘与论文代写默认不提供；极少数边界清晰的定制需求仅在排期充裕时单独评估。</p>
           </div>
           <div>
-            <h3 class="font-semibold text-slate-900 mb-1">4. 严格数据保密与定期清理</h3>
-            <p class="text-sm text-slate-600 leading-relaxed">原始数据与结果仅用于约定管线计算；确认验收完成后按约定周期彻底清理本地存储，支持签署保密协议。</p>
+            <h3 style="font-size:1rem; margin-bottom:4px;">3. 纯邮件异步留痕沟通</h3>
+            <p>采用邮件异步沟通替代碎片化即时聊天，确保参考基因组版本、分组对照关系及质控反馈准确留档、零误传。</p>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4-step Workflow -->
-    <section class="py-16 lg:py-20 px-6 bg-brand-50/70 border-t border-brand-100" aria-labelledby="workflow-heading">
-      <div class="max-w-6xl mx-auto">
-        <h2 id="workflow-heading" class="text-2xl font-bold text-slate-900 mb-12 text-center">极简四步合作流程</h2>
-        <div class="grid md:grid-cols-4 gap-8">
-          <div class="bg-white border border-brand-200 rounded-lg p-6">
-            <div class="w-10 h-10 rounded-full bg-brand-600 text-white flex items-center justify-center mb-4 text-sm font-bold">1</div>
-            <h3 class="font-semibold text-slate-900 mb-2">发送数据概况</h3>
-            <p class="text-sm text-slate-600 leading-relaxed">告知测序类型、物种/基因组版本、样本数量与单样本数据量。</p>
-          </div>
-          <div class="bg-white border border-brand-200 rounded-lg p-6">
-            <div class="w-10 h-10 rounded-full bg-brand-600 text-white flex items-center justify-center mb-4 text-sm font-bold">2</div>
-            <h3 class="font-semibold text-slate-900 mb-2">锁定清单与报价</h3>
-            <p class="text-sm text-slate-600 leading-relaxed">确认标准交付文件清单、预计交付工作日及固定总价。</p>
-          </div>
-          <div class="bg-white border border-brand-200 rounded-lg p-6">
-            <div class="w-10 h-10 rounded-full bg-brand-600 text-white flex items-center justify-center mb-4 text-sm font-bold">3</div>
-            <h3 class="font-semibold text-slate-900 mb-2">管线运行与质控</h3>
-            <p class="text-sm text-slate-600 leading-relaxed">校验数据 MD5 后执行容器化标准管线，人工复核关键质控指标。</p>
-          </div>
-          <div class="bg-white border border-brand-200 rounded-lg p-6">
-            <div class="w-10 h-10 rounded-full bg-brand-600 text-white flex items-center justify-center mb-4 text-sm font-bold">4</div>
-            <h3 class="font-semibold text-slate-900 mb-2">结果交付与结项</h3>
-            <p class="text-sm text-slate-600 leading-relaxed">网盘/云端回传完整通用格式结果包与参数说明，验收后按期销毁源数据。</p>
+          <div>
+            <h3 style="font-size:1rem; margin-bottom:4px;">4. 忠于原始数据客观表现</h3>
+            <p>绝不人为修饰统计显著性；若数据存在降解、污染或批次异常，第一时间依据质控指标客观告知。</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="py-16 px-6 text-center">
-      <a href="contact.html" class="inline-block px-7 py-3 bg-brand-600 text-white text-sm font-medium rounded hover:bg-brand-700 transition-colors">
-        进入联系与咨询页
-      </a>
+    <!-- 4-Step Process -->
+    <section class="section section-pure" aria-labelledby="flow-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">WORKFLOW</div>
+            <h2 id="flow-heading" class="section-title">四步标准交付流程</h2>
+          </div>
+        </div>
+
+        <div class="grid-4">
+          <div class="card">
+            <div>
+              <span class="step-num">01</span>
+              <h3>邮件发送数据概况</h3>
+              <p>按模板发送分析类型、物种版本、样本数量与单样本数据量至工作室邮箱。</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div>
+              <span class="step-num">02</span>
+              <h3>确认清单与排期</h3>
+              <p>24 小时内邮件回复标准交付清单、预计完成工作日、固定报价及数据传输说明。</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div>
+              <span class="step-num">03</span>
+              <h3>容器管线运行与质控</h3>
+              <p>核验原始数据 MD5 无误后启动固定版本标准管线，人工复核 MultiQC 关键指标。</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div>
+              <span class="step-num">04</span>
+              <h3>回传通用结果包</h3>
+              <p>交付完整目录结果包与方法学参数文档；确认验收无误后按期清理源测序数据。</p>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
+
   </main>
 
-  <footer class="py-8 px-6 border-t border-brand-200 bg-white">
-    <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
-      <p class="text-sm text-slate-400">© 2026 鹭白生信工作室 · 专注标准化组学数据基础分析</p>
-      <div class="flex items-center gap-6 text-sm text-slate-500">
-        <a href="services.html" class="hover:text-slate-800 transition-colors">标准分析清单</a>
-        <a href="cases.html" class="hover:text-slate-800 transition-colors">交付规范与背景</a>
-        <a href="about.html" class="hover:text-slate-800 transition-colors">服务边界</a>
-        <a href="contact.html" class="hover:text-slate-800 transition-colors">联系我们</a>
-      </div>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2026 鹭白生信工作室（Egret Bioinformatics）· 标准化组学数据基础分析</div>
+      <nav class="footer-nav" aria-label="页脚导航">
+        <a href="services.html">标准管线清单</a>
+        <a href="cases.html">交付规范</a>
+        <a href="about.html">服务边界</a>
+        <a href="contact.html">邮件联系</a>
+      </nav>
     </div>
   </footer>
 
