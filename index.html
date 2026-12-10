@@ -3,21 +3,21 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>鹭白生信 — 从数据到发表，专注科研生信分析</title>
-  <meta name="description" content="鹭白生信工作室为高校科研人员与临床医生提供专业的生物信息学分析服务，覆盖公共数据库挖掘、多组学分析、SCI论文支持全流程。">
-  <meta name="keywords" content="生物信息学,生信分析,SCI论文,GEO数据库,TCGA,RNA-seq,公共数据挖掘,科研服务">
+  <title>鹭白生信 — 专注标准化组学数据基础分析</title>
+  <meta name="description" content="鹭白生信工作室专注高通量测序标准化基础分析：基因组重测序（WGS）、Bulk RNA-seq、WES Germline、WES Somatic、16S & ITS 微生物组，交付通用开放格式结果与完整质控参数。">
+  <meta name="keywords" content="生物信息学,标准化生信分析,基因组重测序,WGS,Bulk RNA-seq,WES Germline,WES Somatic,16S,ITS,扩增子测序">
   <link rel="canonical" href="https://www.milimaili.com/">
 
   <!-- Open Graph -->
-  <meta property="og:title" content="鹭白生信 — 从数据到发表，专注科研生信分析">
-  <meta property="og:description" content="为科研人员与临床医生提供专业的生物信息学分析服务，覆盖公共数据库挖掘、多组学分析、SCI论文支持全流程。">
+  <meta property="og:title" content="鹭白生信 — 专注标准化组学数据基础分析">
+  <meta property="og:description" content="提供 WGS 重测序、Bulk RNA-seq、WES 胚系/体系突变、16S & ITS 标准化生信管线分析，交付通用格式结果包。">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.milimaili.com/">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="鹭白生信 — 从数据到发表，专注科研生信分析">
-  <meta name="twitter:description" content="为科研人员与临床医生提供专业的生物信息学分析服务，覆盖公共数据库挖掘、多组学分析、SCI论文支持全流程。">
+  <meta name="twitter:title" content="鹭白生信 — 专注标准化组学数据基础分析">
+  <meta name="twitter:description" content="提供 WGS 重测序、Bulk RNA-seq、WES 胚系/体系突变、16S & ITS 标准化生信管线分析，交付通用格式结果包。">
 
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -39,6 +39,7 @@
           },
           fontFamily: {
             sans: ['-apple-system', 'BlinkMacSystemFont', '"PingFang SC"', '"Microsoft YaHei"', '"Noto Sans SC"', '"Helvetica Neue"', 'Arial', 'sans-serif'],
+            mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', 'monospace'],
           }
         }
       }
@@ -54,23 +55,23 @@
         "@type": "Organization",
         "name": "鹭白生信工作室",
         "alternateName": "Egret Bioinformatics Studio",
-        "description": "为高校科研人员与临床医生提供专业的生物信息学分析服务",
+        "description": "专注标准化组学数据基础分析（WGS、Bulk RNA-seq、WES Germline/Somatic、16S & ITS）",
         "url": "https://www.milimaili.com/",
-        "sameAs": [],
         "contactPoint": {
           "@type": "ContactPoint",
-          "contactType": "业务咨询",
+          "contactType": "标准分析咨询",
+          "email": "contact@milimaili.com",
           "availableLanguage": ["Chinese", "English"]
         }
       },
       {
         "@type": "Service",
-        "serviceType": "生物信息学分析服务",
+        "serviceType": "高通量测序标准化生物信息学分析",
         "provider": {"@id": "https://www.milimaili.com/"},
         "areaServed": "CN",
         "audience": {
           "@type": "Audience",
-          "audienceType": "高校科研人员、临床医生"
+          "audienceType": "科研课题组、临床医学研究者、生物科技团队"
         }
       }
     ]
@@ -79,32 +80,30 @@
 
   <link rel="stylesheet" href="assets/css/style.css">
   <link rel="icon" href="favicon.ico" type="image/x-icon">
-
 </head>
 
 <body class="font-sans text-slate-800 bg-white antialiased">
 
-  <!-- Skip Link for Accessibility -->
-  <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:px-4 focus:py-2 focus:bg-brand-500 focus:text-white focus:rounded">
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:px-4 py-2 bg-brand-500 text-white rounded">
     跳转到主要内容
   </a>
 
   <!-- Navigation -->
-  <nav class="fixed top-0 w-full bg-white/90 backdrop-blur-sm border-b border-brand-200 z-50" aria-label="主导航">
+  <nav class="fixed top-0 w-full bg-white/95 backdrop-blur-sm border-b border-brand-200 z-50" aria-label="主导航">
     <div class="max-w-6xl mx-auto px-6">
       <div class="flex justify-between items-center h-20">
         <a href="index.html" class="flex items-center gap-3 text-xl font-bold text-slate-800 tracking-tight" aria-label="鹭白生信首页">
-          <div class="w-20 h-20 rounded-full overflow-hidden flex-shrink-0">
-            <img src="assets/images/egret_logo.webp" alt="" class="h-18 w-auto" loading="eager" decoding="async">
+          <div class="w-14 h-14 rounded-full overflow-hidden flex-shrink-0 flex items-center justify-center">
+            <img src="assets/images/egret_logo.webp" alt="鹭白生信" class="h-14 w-auto" loading="eager" decoding="async">
           </div>
-          鹭白生信
+          <span>鹭白生信</span>
         </a>
 
         <div class="hidden md:flex items-center gap-8">
-          <a href="services.html" class="text-sm text-slate-600 hover:text-slate-800 transition-colors">核心服务</a>
-          <a href="cases.html" class="text-sm text-slate-600 hover:text-slate-800 transition-colors">合作成果</a>
-          <a href="about.html" class="text-sm text-slate-600 hover:text-slate-800 transition-colors">关于我们</a>
-          <a href="contact.html" class="text-sm px-5 py-2 bg-brand-500 text-white rounded hover:bg-brand-600 transition-colors">联系我们</a>
+          <a href="services.html" class="text-sm text-slate-600 hover:text-slate-900 transition-colors">标准分析清单</a>
+          <a href="cases.html" class="text-sm text-slate-600 hover:text-slate-900 transition-colors">交付规范与背景</a>
+          <a href="about.html" class="text-sm text-slate-600 hover:text-slate-900 transition-colors">服务边界</a>
+          <a href="contact.html" class="text-sm px-5 py-2 bg-brand-600 text-white rounded hover:bg-brand-700 transition-colors">预约标准分析</a>
         </div>
 
         <button id="mobile-menu-btn" class="md:hidden p-2 text-slate-600" aria-expanded="false" aria-controls="mobile-menu" aria-label="打开菜单">
@@ -115,116 +114,159 @@
       </div>
     </div>
 
-    <!-- Mobile Menu -->
     <div id="mobile-menu" class="md:hidden hidden bg-white border-b border-brand-200" role="menu">
       <div class="px-6 py-4 space-y-1">
-        <a href="services.html" class="block py-2 text-base text-slate-600" role="menuitem">核心服务</a>
-        <a href="cases.html" class="block py-2 text-base text-slate-600" role="menuitem">合作成果</a>
-        <a href="about.html" class="block py-2 text-base text-slate-600" role="menuitem">关于我们</a>
-        <a href="contact.html" class="block py-2 text-base text-brand-500 font-medium" role="menuitem">联系我们</a>
+        <a href="services.html" class="block py-2 text-base text-slate-600" role="menuitem">标准分析清单</a>
+        <a href="cases.html" class="block py-2 text-base text-slate-600" role="menuitem">交付规范与背景</a>
+        <a href="about.html" class="block py-2 text-base text-slate-600" role="menuitem">服务边界</a>
+        <a href="contact.html" class="block py-2 text-base text-brand-600 font-medium" role="menuitem">预约标准分析</a>
       </div>
     </div>
   </nav>
 
-  <!-- Main Content -->
   <main id="main-content">
 
     <!-- Hero -->
-    <section class="pt-60 pb-20 lg:pt-72 lg:pb-28 px-6" aria-labelledby="hero-heading">
+    <section class="pt-40 pb-20 lg:pt-48 lg:pb-24 px-6" aria-labelledby="hero-heading">
       <div class="max-w-6xl mx-auto">
         <div class="max-w-3xl">
-          <h1 id="hero-heading" class="text-3xl lg:text-4xl font-bold text-slate-800 leading-tight mb-6">
-            从数据到发表，专注科研生信分析
+          <span class="inline-block px-3 py-1 mb-5 text-xs font-semibold tracking-wider text-brand-700 bg-brand-50 border border-brand-200 rounded-full">
+            STANDARDIZED OMICS PIPELINES · 可复现标准管线
+          </span>
+          <h1 id="hero-heading" class="text-3xl lg:text-5xl font-bold text-slate-900 leading-tight mb-6">
+            专注组学数据标准化基础分析，<br class="hidden sm:inline">交付干净、通用的标准结果包
           </h1>
-          <p class="text-lg text-slate-600 leading-relaxed max-w-2xl mb-10">
-            为高校科研人员与临床医生提供专业的生物信息学分析服务。从公共数据库挖掘到多组学整合分析，从原始数据到可发表图表，覆盖 SCI 论文生信分析全流程。
+          <p class="text-lg text-slate-600 leading-relaxed max-w-2xl mb-8">
+            依托 10 年+ 高通量测序（NGS）科研与肿瘤分子诊断管线开发经验，采用容器化可复现工作流（Snakemake / Nextflow / Docker），聚焦五大核心组学标准分析——流程透明、质控严格、交付通用开放格式结果，不制造黑箱，不捆绑冗余套路。
           </p>
           <div class="flex flex-wrap gap-4">
-            <a href="services.html" class="px-7 py-3 bg-brand-500 text-white text-sm font-medium rounded hover:bg-brand-600 transition-colors">
-              了解服务内容
+            <a href="services.html" class="px-7 py-3 bg-brand-600 text-white text-sm font-medium rounded hover:bg-brand-700 transition-colors">
+              查看 5 项标准分析与交付清单
             </a>
             <a href="contact.html" class="px-7 py-3 border border-brand-300 text-slate-700 text-sm font-medium rounded hover:border-brand-400 hover:bg-brand-50 transition-colors">
-              预约咨询
+              发送数据概况获取报价
             </a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Services Overview -->
-    <section class="py-20 lg:py-28 px-6 bg-brand-50" aria-labelledby="services-heading">
+    <!-- 5 Standardized Pipelines -->
+    <section class="py-20 lg:py-24 px-6 bg-brand-50/70 border-y border-brand-100" aria-labelledby="services-heading">
       <div class="max-w-6xl mx-auto">
-        <div class="mb-16">
-          <p class="text-sm font-medium text-brand-500 tracking-wider mb-3">SERVICES</p>
-          <h2 id="services-heading" class="text-3xl lg:text-4xl font-bold text-slate-800">核心服务</h2>
-          <p class="mt-4 text-slate-600 max-w-2xl">围绕科研发表需求，提供从数据挖掘、组学分析到论文支持的一站式生物信息学服务。</p>
+        <div class="mb-14">
+          <p class="text-xs font-semibold text-brand-600 tracking-widest mb-2">CORE PIPELINES</p>
+          <h2 id="services-heading" class="text-2xl lg:text-3xl font-bold text-slate-900">五项标准化基础分析服务</h2>
+          <p class="mt-3 text-slate-600 max-w-2xl">从原始测序数据（FASTQ）出发，严格执行行业公认最佳实践管线，输出可直接用于下游科研或统计复核的通用格式文件。</p>
         </div>
 
-        <div class="grid md:grid-cols-2 gap-8">
-          <!-- Service 1 -->
-          <article class="bg-white border border-brand-200 rounded-lg p-8 hover:border-brand-300 transition-colors">
-            <div class="flex items-center gap-3 mb-4">
-              <div class="w-10 h-10 rounded-lg bg-brand-50 flex items-center justify-center flex-shrink-0" aria-hidden="true">
-                <svg class="w-5 h-5 text-brand-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
-                </svg>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- 1. WGS -->
+          <article class="bg-white border border-brand-200 rounded-lg p-7 hover:border-brand-400 transition-colors flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="px-2.5 py-1 bg-brand-50 text-brand-700 text-xs font-mono font-medium rounded">01 · WGS</span>
+                <span class="text-xs text-slate-400 font-mono">FASTQ → BAM / VCF</span>
               </div>
-              <h3 class="text-xl font-semibold text-slate-800">公共数据库挖掘</h3>
+              <h3 class="text-lg font-bold text-slate-900 mb-3">基因组重测序标准分析</h3>
+              <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                覆盖原始数据质控过滤、参考基因组比对与去重、全基因组深度与覆盖度统计、SNP / InDel 标准变异检出及基础功能注释（可选基础 SV/CNV 检出）。
+              </p>
             </div>
-            <p class="text-slate-600 leading-relaxed">
-              充分利用 GEO、TCGA、CGGA、GTEx 等公开数据资源，无需自行实验即可开展研究。支持从数据检索、清洗、质控到深度分析的全流程服务。
-            </p>
+            <div class="pt-4 border-t border-slate-100 text-xs text-slate-500 font-mono">
+              交付：MultiQC HTML · VCF/TSV 注释表 · 参数清单
+            </div>
           </article>
 
-          <!-- Service 2 -->
-          <article class="bg-white border border-brand-200 rounded-lg p-8 hover:border-brand-300 transition-colors">
-            <div class="flex items-center gap-3 mb-4">
-              <div class="w-10 h-10 rounded-lg bg-brand-50 flex items-center justify-center flex-shrink-0" aria-hidden="true">
-                <svg class="w-5 h-5 text-brand-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
-                </svg>
+          <!-- 2. Bulk RNA-seq -->
+          <article class="bg-white border border-brand-200 rounded-lg p-7 hover:border-brand-400 transition-colors flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="px-2.5 py-1 bg-brand-50 text-brand-700 text-xs font-mono font-medium rounded">02 · Transcriptome</span>
+                <span class="text-xs text-slate-400 font-mono">FASTQ → Matrix / DEG</span>
               </div>
-              <h3 class="text-xl font-semibold text-slate-800">常规组学数据分析</h3>
+              <h3 class="text-lg font-bold text-slate-900 mb-3">Bulk 转录组标准分析</h3>
+              <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                完成质控清洗、参考基因组比对（HISAT2 / STAR）、基因与转录本定量（Raw Counts / TPM / FPKM）、样本 PCA 相关性评估，以及明确分组下的标准差异表达与 GO/KEGG 基础富集统计表。
+              </p>
             </div>
-            <p class="text-slate-600 leading-relaxed">
-              支持 Bulk RNA-seq、miRNA、lncRNA、单细胞、甲基化芯片、微生物组、蛋白组、代谢组等各类组学数据的标准化分析流程。
-            </p>
+            <div class="pt-4 border-t border-slate-100 text-xs text-slate-500 font-mono">
+              交付：表达矩阵 CSV/TSV · DESeq2 结果表 · QC 报告
+            </div>
           </article>
 
-          <!-- Service 3 -->
-          <article class="bg-white border border-brand-200 rounded-lg p-8 hover:border-brand-300 transition-colors">
-            <div class="flex items-center gap-3 mb-4">
-              <div class="w-10 h-10 rounded-lg bg-brand-50 flex items-center justify-center flex-shrink-0" aria-hidden="true">
-                <svg class="w-5 h-5 text-brand-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
-                </svg>
+          <!-- 3. WES Germline -->
+          <article class="bg-white border border-brand-200 rounded-lg p-7 hover:border-brand-400 transition-colors flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="px-2.5 py-1 bg-brand-50 text-brand-700 text-xs font-mono font-medium rounded">03 · WES Germline</span>
+                <span class="text-xs text-slate-400 font-mono">FASTQ → VCF / TSV</span>
               </div>
-              <h3 class="text-xl font-semibold text-slate-800">SCI 论文与科研支持</h3>
+              <h3 class="text-lg font-bold text-slate-900 mb-3">WES 胚系变异标准分析</h3>
+              <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                支持单样本或家系样品，遵循 GATK Best Practices / DeepVariant 标准管线，统计捕获靶区覆盖度与均一性，完成胚系 SNV / InDel 检测及人群频率（gnomAD）、ClinVar 等通用数据库基础注释。
+              </p>
             </div>
-            <p class="text-slate-600 leading-relaxed">
-              不仅提供数据分析，更协助您将结果转化为高质量的学术论文。从课题设计到审稿回复，提供全流程科研支持服务。
-            </p>
+            <div class="pt-4 border-t border-slate-100 text-xs text-slate-500 font-mono">
+              交付：靶区捕获 QC · 标准 VCF/gVCF · 变异注释宽表
+            </div>
           </article>
 
-          <!-- Service 4 -->
-          <article class="bg-white border border-brand-200 rounded-lg p-8 hover:border-brand-300 transition-colors">
-            <div class="flex items-center gap-3 mb-4">
-              <div class="w-10 h-10 rounded-lg bg-brand-50 flex items-center justify-center flex-shrink-0" aria-hidden="true">
-                <svg class="w-5 h-5 text-brand-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13 10V3L4 14h7v7l9-11h-7z"/>
-                </svg>
+          <!-- 4. WES Somatic -->
+          <article class="bg-white border border-brand-200 rounded-lg p-7 hover:border-brand-400 transition-colors flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="px-2.5 py-1 bg-brand-50 text-brand-700 text-xs font-mono font-medium rounded">04 · WES Somatic</span>
+                <span class="text-xs text-slate-400 font-mono">Paired/Single → VCF / MAF</span>
               </div>
-              <h3 class="text-xl font-semibold text-slate-800">AI + 生信自动化</h3>
+              <h3 class="text-lg font-bold text-slate-900 mb-3">WES 体系突变标准分析</h3>
+              <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                支持肿瘤-正常配对（Paired）或单肿瘤样本，基于 Mutect2 标准流程完成污染评估、方向偏倚过滤、体系 SNV / InDel 检出、COSMIC/ClinVar 通用注释及标准 MAF 格式转换（可选基础 TMB/MSI 统计）。
+              </p>
             </div>
-            <p class="text-slate-600 leading-relaxed">
-              将 AI 与生物信息学分析深度结合，用 AI 分担繁琐事务，让研究者更专注于科学问题与创新。
-            </p>
+            <div class="pt-4 border-t border-slate-100 text-xs text-slate-500 font-mono">
+              交付：配对质控统计 · Pass VCF &amp; MAF · 注释总表
+            </div>
+          </article>
+
+          <!-- 5. 16S & ITS -->
+          <article class="bg-white border border-brand-200 rounded-lg p-7 hover:border-brand-400 transition-colors flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="px-2.5 py-1 bg-brand-50 text-brand-700 text-xs font-mono font-medium rounded">05 · Amplicon</span>
+                <span class="text-xs text-slate-400 font-mono">FASTQ → ASV / Taxa</span>
+              </div>
+              <h3 class="text-lg font-bold text-slate-900 mb-3">16S &amp; ITS 扩增子标准分析</h3>
+              <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                覆盖引物切除（Cutadapt）、DADA2 去噪生成精确 ASV 特征表与去嵌合体、物种分类学注释（QIIME 2 + SILVA / UNITE）、各级物种相对丰度宽表及基础 Alpha / Beta 多样性指标矩阵。
+              </p>
+            </div>
+            <div class="pt-4 border-t border-slate-100 text-xs text-slate-500 font-mono">
+              交付：ASV 特征表 BIOM/TSV · 代表序列 · 丰度与多样性表
+            </div>
+          </article>
+
+          <!-- Future Direction: AI + Genomics Tools -->
+          <article class="bg-slate-50 border border-dashed border-brand-300 rounded-lg p-7 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="px-2.5 py-1 bg-white border border-brand-200 text-slate-600 text-xs font-mono font-medium rounded">LAB · 筹备探索中</span>
+                <span class="text-xs text-brand-600">AI × Genomics</span>
+              </div>
+              <h3 class="text-lg font-bold text-slate-800 mb-3">AI 辅助基因组解读工具</h3>
+              <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                后续将逐步探索面向真实业务痛点的轻量级在线实用小工具，如 WES 数据报告辅助解读、ACMG 变异致病性评级速查、胚系与体系突变注释辅助核验等。
+              </p>
+            </div>
+            <div class="pt-4 border-t border-slate-200/70 text-xs text-slate-500">
+              循序渐进研发中，敬请关注
+            </div>
           </article>
         </div>
 
-        <div class="mt-12 text-center">
-          <a href="services.html" class="inline-flex items-center gap-2 text-sm font-medium text-brand-500 hover:text-brand-600 transition-colors">
-            查看全部服务内容
+        <div class="mt-10 text-center">
+          <a href="services.html" class="inline-flex items-center gap-2 text-sm font-medium text-brand-600 hover:text-brand-700 transition-colors">
+            查看各项管线的输入要求与完整交付文件列表
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
             </svg>
@@ -233,35 +275,55 @@
       </div>
     </section>
 
-    <!-- Trust / Stats -->
-    <section class="py-20 lg:py-28 px-6" aria-labelledby="trust-heading">
+    <!-- Clear Scope Boundaries -->
+    <section class="py-20 lg:py-24 px-6" aria-labelledby="boundary-heading">
       <div class="max-w-6xl mx-auto">
-        <div class="grid md:grid-cols-3 gap-8 text-center">
-          <div>
-            <p class="text-4xl font-bold text-slate-800 mb-2">10 年+</p>
-            <p class="text-slate-600">科研项目经验</p>
+        <div class="mb-12">
+          <p class="text-xs font-semibold text-brand-600 tracking-widest mb-2">SCOPE &amp; BOUNDARIES</p>
+          <h2 id="boundary-heading" class="text-2xl lg:text-3xl font-bold text-slate-900">清晰的服务边界，让合作高效省心</h2>
+          <p class="mt-3 text-slate-600 max-w-2xl">为保障交付质量与响应效率，本工作室采用轻量级标准化运营模式，在启动前即明确包含与不包含的范围。</p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="border border-emerald-200 bg-emerald-50/40 rounded-lg p-7">
+            <h3 class="text-base font-bold text-slate-900 mb-3">✅ 标准服务包含</h3>
+            <ul class="space-y-2.5 text-sm text-slate-700 leading-relaxed">
+              <li>• 原始数据 MD5 校验与严格质控汇总（MultiQC）</li>
+              <li>• 容器化固定版本标准管线运行与日志留痕</li>
+              <li>• 通用开放格式结果表（CSV / TSV / VCF / MAF / BIOM）</li>
+              <li>• 完整软件版本、参考数据库版本与参数说明文档（可直接用于论文 Methods 撰写）</li>
+            </ul>
           </div>
-          <div>
-            <p class="text-4xl font-bold text-slate-800 mb-2">SCI 发表</p>
-            <p class="text-slate-600">已协助客户发表学术论文</p>
+
+          <div class="border border-slate-200 bg-slate-50/70 rounded-lg p-7">
+            <h3 class="text-base font-bold text-slate-900 mb-3">⛔ 默认不提供</h3>
+            <ul class="space-y-2.5 text-sm text-slate-600 leading-relaxed">
+              <li>• 基于标准结果之外的散弹式下游个性化挖掘</li>
+              <li>• 无明确边界的反复图表美化、拼图与配色调整</li>
+              <li>• 纯公共数据库（GEO / TCGA）无湿实验数据挖掘</li>
+              <li>• SCI 论文代写及无边界审稿意见返修兜底</li>
+            </ul>
           </div>
-          <div>
-            <p class="text-4xl font-bold text-slate-800 mb-2">全流程</p>
-            <p class="text-slate-600">从选题到审稿回复</p>
+
+          <div class="border border-brand-200 bg-brand-50/40 rounded-lg p-7">
+            <h3 class="text-base font-bold text-slate-900 mb-3">🤝 关于少数定制需求</h3>
+            <p class="text-sm text-slate-700 leading-relaxed">
+              通用格式标准结果已设计为极易衔接 R / Python 或主流可视化软件。如您确有目标非常明确的下游定制分析需求，<strong>默认不包含在基础报价内</strong>；仅在本人当期精力与排期允许的前提下，另行线下沟通评估范围与报价。
+            </p>
           </div>
         </div>
       </div>
     </section>
 
     <!-- CTA -->
-    <section class="py-20 lg:py-28 px-6 bg-brand-50" aria-labelledby="cta-heading">
-      <div class="max-w-6xl mx-auto text-center">
-        <h2 id="cta-heading" class="text-3xl lg:text-4xl font-bold text-slate-800 mb-6">准备好开始您的项目了吗？</h2>
-        <p class="text-slate-600 leading-relaxed mb-10 max-w-2xl mx-auto">
-          无论您是已有数据需要分析，还是希望基于公共数据库开展新课题，都可以与我们联系。我们会在 24 小时内回复您的咨询。
+    <section class="py-16 lg:py-20 px-6 bg-brand-50 border-t border-brand-100" aria-labelledby="cta-heading">
+      <div class="max-w-4xl mx-auto text-center">
+        <h2 id="cta-heading" class="text-2xl lg:text-3xl font-bold text-slate-900 mb-4">已有测序数据需要跑通标准分析？</h2>
+        <p class="text-slate-600 leading-relaxed mb-8 max-w-2xl mx-auto">
+          只需告知物种、分析类型（WGS / RNA-seq / WES / 16S / ITS）与样本数量，即可快速确认标准交付物清单、周期与一口价。
         </p>
-        <a href="contact.html" class="inline-block px-7 py-3 bg-brand-500 text-white text-sm font-medium rounded hover:bg-brand-600 transition-colors">
-          立即联系我们
+        <a href="contact.html" class="inline-block px-7 py-3 bg-brand-600 text-white text-sm font-medium rounded hover:bg-brand-700 transition-colors">
+          查看联系方式与咨询须知
         </a>
       </div>
     </section>
@@ -270,11 +332,11 @@
   <!-- Footer -->
   <footer class="py-8 px-6 border-t border-brand-200 bg-white">
     <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
-      <p class="text-sm text-brand-400">© 2026 鹭白生信工作室</p>
+      <p class="text-sm text-slate-400">© 2026 鹭白生信工作室 · 专注标准化组学数据基础分析</p>
       <div class="flex items-center gap-6 text-sm text-slate-500">
-        <a href="services.html" class="hover:text-slate-800 transition-colors">核心服务</a>
-        <a href="cases.html" class="hover:text-slate-800 transition-colors">合作成果</a>
-        <a href="about.html" class="hover:text-slate-800 transition-colors">关于我们</a>
+        <a href="services.html" class="hover:text-slate-800 transition-colors">标准分析清单</a>
+        <a href="cases.html" class="hover:text-slate-800 transition-colors">交付规范与背景</a>
+        <a href="about.html" class="hover:text-slate-800 transition-colors">服务边界</a>
         <a href="contact.html" class="hover:text-slate-800 transition-colors">联系我们</a>
       </div>
     </div>

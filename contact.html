@@ -3,23 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>联系我们 | 鹭白生信 — 从数据到发表，专注科研生信分析</title>
-  <meta name="description" content="联系鹭白生信工作室获取生物信息学分析服务咨询。通过邮箱或微信与我们取得联系，我们将在24小时内回复。">
-  <meta name="keywords" content="生物信息学,生信分析,联系,咨询,科研服务">
+  <title>联系咨询 | 鹭白生信 — 预约标准组学数据分析</title>
+  <meta name="description" content="联系鹭白生信工作室预约 WGS 重测序、Bulk RNA-seq、WES Germline/Somatic、16S & ITS 标准化数据分析。提供邮箱与微信咨询。">
+  <meta name="keywords" content="生信标准分析咨询,WGS报价,WES分析咨询,RNA-seq标准分析,鹭白生信联系方式">
   <link rel="canonical" href="https://www.milimaili.com/contact.html">
 
-  <!-- Open Graph -->
-  <meta property="og:title" content="联系我们 | 鹭白生信">
-  <meta property="og:description" content="获取生物信息学分析服务咨询，通过邮箱或微信联系我们。">
+  <meta property="og:title" content="联系咨询 | 鹭白生信">
+  <meta property="og:description" content="发送测序数据概况，获取五大标准组学管线分析排期与一口价。">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.milimaili.com/contact.html">
 
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="联系我们 | 鹭白生信">
-  <meta name="twitter:description" content="获取生物信息学分析服务咨询，通过邮箱或微信联系我们。">
-
-  <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -39,6 +32,7 @@
           },
           fontFamily: {
             sans: ['-apple-system', 'BlinkMacSystemFont', '"PingFang SC"', '"Microsoft YaHei"', '"Noto Sans SC"', '"Helvetica Neue"', 'Arial', 'sans-serif'],
+            mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', 'monospace'],
           }
         }
       }
@@ -47,32 +41,30 @@
 
   <link rel="stylesheet" href="assets/css/style.css">
   <link rel="icon" href="favicon.ico" type="image/x-icon">
-
 </head>
 
 <body class="font-sans text-slate-800 bg-white antialiased">
 
-  <!-- Skip Link for Accessibility -->
-  <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:px-4 focus:py-2 focus:bg-brand-500 focus:text-white focus:rounded">
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:px-4 py-2 bg-brand-500 text-white rounded">
     跳转到主要内容
   </a>
 
   <!-- Navigation -->
-  <nav class="fixed top-0 w-full bg-white/90 backdrop-blur-sm border-b border-brand-200 z-50" aria-label="主导航">
+  <nav class="fixed top-0 w-full bg-white/95 backdrop-blur-sm border-b border-brand-200 z-50" aria-label="主导航">
     <div class="max-w-6xl mx-auto px-6">
       <div class="flex justify-between items-center h-20">
         <a href="index.html" class="flex items-center gap-3 text-xl font-bold text-slate-800 tracking-tight" aria-label="鹭白生信首页">
-          <div class="w-20 h-20 rounded-full overflow-hidden flex-shrink-0">
-            <img src="assets/images/egret_logo.webp" alt="" class="h-18 w-auto" loading="eager" decoding="async">
+          <div class="w-14 h-14 rounded-full overflow-hidden flex-shrink-0 flex items-center justify-center">
+            <img src="assets/images/egret_logo.webp" alt="鹭白生信" class="h-14 w-auto" loading="eager" decoding="async">
           </div>
-          鹭白生信
+          <span>鹭白生信</span>
         </a>
 
         <div class="hidden md:flex items-center gap-8">
-          <a href="services.html" class="text-sm text-slate-600 hover:text-slate-800 transition-colors">核心服务</a>
-          <a href="cases.html" class="text-sm text-slate-600 hover:text-slate-800 transition-colors">合作成果</a>
-          <a href="about.html" class="text-sm text-slate-600 hover:text-slate-800 transition-colors">关于我们</a>
-          <a href="contact.html" class="text-sm px-5 py-2 bg-brand-500 text-white rounded hover:bg-brand-600 transition-colors">联系我们</a>
+          <a href="services.html" class="text-sm text-slate-600 hover:text-slate-900 transition-colors">标准分析清单</a>
+          <a href="cases.html" class="text-sm text-slate-600 hover:text-slate-900 transition-colors">交付规范与背景</a>
+          <a href="about.html" class="text-sm text-slate-600 hover:text-slate-900 transition-colors">服务边界</a>
+          <a href="contact.html" class="text-sm px-5 py-2 bg-brand-600 text-white rounded hover:bg-brand-700 transition-colors">预约标准分析</a>
         </div>
 
         <button id="mobile-menu-btn" class="md:hidden p-2 text-slate-600" aria-expanded="false" aria-controls="mobile-menu" aria-label="打开菜单">
@@ -83,110 +75,100 @@
       </div>
     </div>
 
-    <!-- Mobile Menu -->
     <div id="mobile-menu" class="md:hidden hidden bg-white border-b border-brand-200" role="menu">
       <div class="px-6 py-4 space-y-1">
-        <a href="services.html" class="block py-2 text-base text-slate-600" role="menuitem">核心服务</a>
-        <a href="cases.html" class="block py-2 text-base text-slate-600" role="menuitem">合作成果</a>
-        <a href="about.html" class="block py-2 text-base text-slate-600" role="menuitem">关于我们</a>
-        <a href="contact.html" class="block py-2 text-base text-brand-500 font-medium" role="menuitem">联系我们</a>
+        <a href="services.html" class="block py-2 text-base text-slate-600" role="menuitem">标准分析清单</a>
+        <a href="cases.html" class="block py-2 text-base text-slate-600" role="menuitem">交付规范与背景</a>
+        <a href="about.html" class="block py-2 text-base text-slate-600" role="menuitem">服务边界</a>
+        <a href="contact.html" class="block py-2 text-base text-brand-600 font-medium" role="menuitem">预约标准分析</a>
       </div>
     </div>
   </nav>
 
-  <!-- Main Content -->
   <main id="main-content">
 
-    <!-- Page Header -->
-    <section class="pt-40 pb-16 lg:pt-52 lg:pb-20 px-6 bg-brand-50" aria-labelledby="contact-heading">
+    <section class="pt-36 pb-14 lg:pt-44 lg:pb-16 px-6 bg-brand-50 border-b border-brand-100" aria-labelledby="contact-heading">
       <div class="max-w-6xl mx-auto">
-        <p class="text-sm font-medium text-brand-500 tracking-wider mb-3">CONTACT</p>
-        <h1 id="contact-heading" class="text-3xl lg:text-4xl font-bold text-slate-800">开始您的项目</h1>
-        <p class="mt-4 text-slate-600 max-w-2xl">无论您是已有数据需要分析，还是希望基于公共数据库开展新课题，都可以与我们联系。我们会在 24 小时内回复您的咨询。</p>
+        <p class="text-xs font-semibold text-brand-600 tracking-widest mb-2">CONTACT &amp; INQUIRY</p>
+        <h1 id="contact-heading" class="text-3xl lg:text-4xl font-bold text-slate-900">预约标准化组学分析</h1>
+        <p class="mt-3 text-slate-600 max-w-2xl leading-relaxed">
+          为节省双方沟通时间，添加微信或发送邮件时请附上下方 4 项基础数据信息，通常会在 24 小时内确认档期与标准报价。
+        </p>
       </div>
     </section>
 
     <!-- Contact Methods -->
-    <section class="py-20 lg:py-28 px-6" aria-labelledby="contact-methods-heading">
-      <div class="max-w-6xl mx-auto">
-        <div class="grid md:grid-cols-2 gap-12">
-          <!-- Email -->
-          <div>
-            <h2 id="contact-methods-heading" class="text-2xl font-bold text-slate-800 mb-6">邮箱咨询</h2>
-            <a href="mailto:contact@milimaili.com" class="text-xl text-slate-800 font-semibold hover:text-brand-600 transition-colors">
-              contact@milimaili.com
-            </a>
-            <p class="text-sm text-slate-400 mt-2">点击跳转邮箱客户端发送邮件</p>
+    <section class="py-16 lg:py-24 px-6" aria-labelledby="contact-methods-heading">
+      <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12">
 
-            <div class="mt-10">
-              <h3 class="text-lg font-semibold text-slate-800 mb-4">咨询时请提供</h3>
-              <ul class="space-y-3 text-slate-600">
-                <li class="flex items-start gap-2">
-                  <span class="text-brand-500 mt-0.5" aria-hidden="true">•</span>
-                  <span>您的研究方向与大致需求</span>
-                </li>
-                <li class="flex items-start gap-2">
-                  <span class="text-brand-500 mt-0.5" aria-hidden="true">•</span>
-                  <span>数据类型与样本量（如有）</span>
-                </li>
-                <li class="flex items-start gap-2">
-                  <span class="text-brand-500 mt-0.5" aria-hidden="true">•</span>
-                  <span>期望完成时间与目标期刊</span>
-                </li>
-              </ul>
-            </div>
+        <div>
+          <h2 id="contact-methods-heading" class="text-2xl font-bold text-slate-900 mb-4">邮箱咨询</h2>
+          <a href="mailto:contact@milimaili.com" class="text-xl text-brand-700 font-semibold hover:text-brand-600 transition-colors font-mono">
+            contact@milimaili.com
+          </a>
+          <p class="text-xs text-slate-400 mt-1.5">点击可直接唤起邮件客户端发送</p>
+
+          <div class="mt-8 bg-slate-50 border border-brand-200 rounded-lg p-6">
+            <h3 class="text-base font-bold text-slate-900 mb-3">咨询时请一并提供（可直接复制填空）</h3>
+            <ul class="space-y-2.5 text-sm text-slate-700 leading-relaxed">
+              <li><strong>1. 分析类型</strong>：WGS 重测序 / Bulk RNA-seq / WES Germline / WES Somatic / 16S 或 ITS</li>
+              <li><strong>2. 物种与基因组版本</strong>：如 Human GRCh38 / Mouse GRCm39（WES 请注明捕获芯片或是否提供 BED 文件；16S/ITS 请注明扩增区段与引物序列）</li>
+              <li><strong>3. 样本规模</strong>：样本总数、是否配对/分组、单样本测序数据量（如 PE150, 6G/样本）</li>
+              <li><strong>4. 交付预期</strong>：数据传递方式（云盘/硬盘）与期望拿到标准结果的日期</li>
+            </ul>
           </div>
+        </div>
 
-          <!-- WeChat -->
-          <div>
-            <h2 class="text-2xl font-bold text-slate-800 mb-6">微信咨询</h2>
-            <div class="grid grid-cols-2 gap-6">
-              <div>
-                <p class="text-sm text-slate-500 mb-3">添加微信</p>
-                <img src="assets/images/wechat_qr_code.webp?v=1" alt="微信咨询二维码" class="w-36 h-36 object-contain rounded-lg border border-brand-200 block" onerror="this.style.display='none'; this.outerHTML='<div class=\'w-36 h-36 rounded-lg border border-brand-200 flex items-center justify-center text-xs text-brand-400\'>请放置二维码图片<br>wechat_qr_code.webp</div>';">
-                <p class="text-xs text-slate-400 mt-2">扫码添加微信咨询</p>
-              </div>
-              <div>
-                <p class="text-sm text-slate-500 mb-3">交流群</p>
-                <img src="assets/images/wechat_group_qr_code.webp?v=2" alt="微信群二维码" class="w-36 h-36 object-contain rounded-lg border border-brand-200 block" onerror="this.style.display='none'; this.outerHTML='<div class=\'w-36 h-36 rounded-lg border border-brand-200 flex items-center justify-center text-xs text-brand-400\'>请放置二维码图片<br>wechat_group_qr_code.webp</div>';">
-                <p class="text-xs text-slate-400 mt-2">扫码加入交流群</p>
-              </div>
+        <div>
+          <h2 class="text-2xl font-bold text-slate-900 mb-6">微信联系</h2>
+          <div class="grid grid-cols-2 gap-6">
+            <div>
+              <p class="text-sm font-medium text-slate-700 mb-3">添加主理人微信</p>
+              <img src="assets/images/wechat_qr_code.webp?v=1" alt="微信咨询二维码" class="w-40 h-40 object-contain rounded-lg border border-brand-200 block" onerror="this.style.display='none'; this.outerHTML='<div class=\'w-40 h-40 rounded-lg border border-brand-200 flex items-center justify-center text-xs text-brand-400\'>二维码加载失败</div>';">
+              <p class="text-xs text-slate-500 mt-2">备注“组学类型 + 样本数”优先通过</p>
+            </div>
+            <div>
+              <p class="text-sm font-medium text-slate-700 mb-3">生信交流群</p>
+              <img src="assets/images/wechat_group_qr_code.webp?v=2" alt="微信群二维码" class="w-40 h-40 object-contain rounded-lg border border-brand-200 block" onerror="this.style.display='none'; this.outerHTML='<div class=\'w-40 h-40 rounded-lg border border-brand-200 flex items-center justify-center text-xs text-brand-400\'>二维码加载失败</div>';">
+              <p class="text-xs text-slate-500 mt-2">技术与工具动态交流</p>
             </div>
           </div>
         </div>
+
       </div>
     </section>
 
     <!-- FAQ -->
-    <section class="py-20 lg:py-28 px-6 bg-brand-50" aria-labelledby="faq-heading">
+    <section class="py-16 lg:py-20 px-6 bg-brand-50/70 border-t border-brand-100" aria-labelledby="faq-heading">
       <div class="max-w-6xl mx-auto">
-        <h2 id="faq-heading" class="text-2xl font-bold text-slate-800 mb-10">常见问题</h2>
-        <div class="space-y-6">
-          <details class="bg-white border border-brand-200 rounded-lg p-6">
-            <summary class="font-semibold text-slate-800 cursor-pointer">分析周期一般需要多久？</summary>
-            <p class="text-slate-600 mt-3 leading-relaxed">常规分析项目通常在 2-4 周内完成，具体周期取决于数据量、分析复杂度以及您的反馈速度。我们会在项目启动前提供详细的时间计划。</p>
+        <h2 id="faq-heading" class="text-2xl font-bold text-slate-900 mb-8">常见问题与边界确认</h2>
+        <div class="space-y-4">
+          <details class="bg-white border border-brand-200 rounded-lg p-6" open>
+            <summary class="font-semibold text-slate-900 cursor-pointer">标准基础分析一般多久交付？</summary>
+            <p class="text-slate-600 mt-3 text-sm leading-relaxed">原始 FASTQ 数据完整到位并通过 MD5 校验后，常规样本规模（如数十例以内 RNA-seq / 16S / WES）通常在 <strong>3–7 个工作日</strong>内交付完整通用格式结果包；大队列或高深度全基因组重测序将在启动前明确排期。</p>
           </details>
+
           <details class="bg-white border border-brand-200 rounded-lg p-6">
-            <summary class="font-semibold text-slate-800 cursor-pointer">如何保证数据安全？</summary>
-            <p class="text-slate-600 mt-3 leading-relaxed">我们严格遵守数据保密原则，所有客户数据仅用于约定分析目的，分析完成后可按您的要求删除。如有需要，可签署保密协议。</p>
+            <summary class="font-semibold text-slate-900 cursor-pointer">拿到通用格式结果后，如果还需要个性化深度分析或定制改图怎么办？</summary>
+            <p class="text-slate-600 mt-3 text-sm leading-relaxed">本工作室默认仅提供标准化基础管线结果（交付的 CSV/TSV/VCF/MAF/BIOM 文件均已结构化整理，极易直接导入 R、Python 或在线绘图平台使用）。下游个性化分析需求<strong>默认不提供</strong>；少数目标极其明确的定制需求，仅在主理人当期排期与精力充裕时另行线下评估。</p>
           </details>
+
           <details class="bg-white border border-brand-200 rounded-lg p-6">
-            <summary class="font-semibold text-slate-800 cursor-pointer">没有原始数据可以分析吗？</summary>
-            <p class="text-slate-600 mt-3 leading-relaxed">当然可以。我们可以从 GEO、TCGA 等公共数据库中检索与您研究相关的公开数据，进行深度挖掘分析，无需您提供原始实验数据。</p>
+            <summary class="font-semibold text-slate-900 cursor-pointer">没有自有测序数据，纯 GEO / TCGA 公共数据库挖掘或 SCI 论文全包接吗？</summary>
+            <p class="text-slate-600 mt-3 text-sm leading-relaxed">抱歉，目前工作室已停止承接纯公共数据库挖掘、生信套路拼凑及 SCI 论文全流程代办类业务，仅专注自有测序数据的标准化基础分析交付。</p>
           </details>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- Footer -->
   <footer class="py-8 px-6 border-t border-brand-200 bg-white">
     <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
-      <p class="text-sm text-brand-400">© 2026 鹭白生信工作室</p>
+      <p class="text-sm text-slate-400">© 2026 鹭白生信工作室 · 专注标准化组学数据基础分析</p>
       <div class="flex items-center gap-6 text-sm text-slate-500">
-        <a href="services.html" class="hover:text-slate-800 transition-colors">核心服务</a>
-        <a href="cases.html" class="hover:text-slate-800 transition-colors">合作成果</a>
-        <a href="about.html" class="hover:text-slate-800 transition-colors">关于我们</a>
+        <a href="services.html" class="hover:text-slate-800 transition-colors">标准分析清单</a>
+        <a href="cases.html" class="hover:text-slate-800 transition-colors">交付规范与背景</a>
+        <a href="about.html" class="hover:text-slate-800 transition-colors">服务边界</a>
         <a href="contact.html" class="hover:text-slate-800 transition-colors">联系我们</a>
       </div>
     </div>
